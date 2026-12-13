@@ -1,0 +1,7 @@
+{
+  "name": "DI05-TaAp03",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
