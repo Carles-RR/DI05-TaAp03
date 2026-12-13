@@ -2,7 +2,7 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'io.ionic.starter',
-  appName: 'DI05-TaAp03',
+  appName: 'DI05_TA03_Plantilla_2627',
   webDir: 'www'
 };
 
