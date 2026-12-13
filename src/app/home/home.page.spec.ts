@@ -36,7 +36,10 @@ describe('HomePage', () => {
 
       // textContent contiene el texto visible del elemento y sus descendientes.
       // Comprobar si contiene el texto: Comprobar mayoría de edad
+      const titulo = fixture.nativeElement.querySelector('ion-card-title');
 
+      expect(titulo).not.toBeNull();
+      expect(titulo.textContent).toContain('Comprobar mayoría de edad');
     });
 
     it('renderiza una tarjeta (ion-card) y un botón (button)', () => {
@@ -49,13 +52,20 @@ describe('HomePage', () => {
 
       // El botón debe existir y mostrar el texto que identifica su acción.
       // El botón que no sea null y que contiene el texto "Ejecutar comprobación"
+      const tarjetas = fixture.nativeElement.querySelectorAll('ion-card');
+      const boton = fixture.nativeElement.querySelector('ion-button');
 
+      expect(tarjetas.length).toBe(1);
+      expect(boton).not.toBeNull();
+      expect(boton.textContent).toContain('Ejecutar comprobación');
     });
 
     it('no muestra el resultado antes de ejecutar la comprobación', () => {
       // TODO
       // @if no renderiza .result mientras resultado todavía sea una cadena vacía.
-      
+      const resultado = fixture.nativeElement.querySelector('.result');
+
+      expect(resultado).toBeNull();
     });
 
     it('muestra el resultado de mayoría de edad y su atributo accesible', () => {
